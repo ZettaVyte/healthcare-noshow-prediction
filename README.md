@@ -3,6 +3,7 @@ Pipeline de Machine Learning para prever faltas em consultas médicas (110 mil+ 
 
 # Predição de Absenteísmo em Consultas Médicas (No-Show)
 [![Run on Kaggle](https://img.shields.io/badge/Kaggle-Run%20Notebook-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/code/vitorifantunes/healthcare-noshow-prediction-vfa)
+
 Modelo de classificação supervisionada para prever a probabilidade de não comparecimento de pacientes a consultas na rede pública de saúde, apoiando ações preventivas de confirmação ativa e otimização de agendas.
 
 ## Contexto de Negócio
